@@ -13,6 +13,5 @@ Javascript exercise
 This week for homework, I added a clickable JavaScript interaction to an image on my site that changes the text color on the page and plays a sound. I made it so that if the user clicks on the image of the eagle spider on my “book.html” page, an eagle sound plays and the text color is changed to red. The eagle sound feels like the kind of stupid, simple, obtuse feedback I would want from this site, but I’m unsure about the text color change; it doesn’t feel as interesting. 
 
 [eagle.mp3](https://github.com/user-attachments/files/34044489/eagle.mp3)
-[book.html](https://
+[book.html](https://github.com/user-attachments/files/34044501/book.html)
 [style1.css](https://github.com/user-attachments/files/34044511/style1.css)
-github.com/user-attachments/files/34044501/book.html)

@@ -10,10 +10,11 @@ After presenting my site, I want to expand on the interactive elements of my sit
 
 Javascript exercise
 
-This week for homework, I added a clickable JavaScript interaction to an image on my site that changes the text color on the page and plays a sound. I made it so that if the user clicks on the image of the eagle spider on my “book.html” page, an eagle sound plays and the text color is changed to red. The eagle sound feels like the kind of stupid, simple, obtuse feedback I would want from this site, but I’m unsure about the text
+This week for homework, I added a clickable JavaScript interaction to an image on my site that changes the text color on the page and plays a sound. I made it so that if the user clicks on the image of the eagle spider on my “book.html” page, an eagle sound plays and the text color is changed to red. The eagle sound feels like the kind of stupid, simple, obtuse feedback I would want from this site, but I’m unsure about the text color change; it doesn’t feel as interesting.
 <img width="857" height="902" alt="Screenshot 2026-10-27 at 4 55 00 PM" src="https://github.com/user-attachments/assets/5f8f9be5-8e1b-4f41-b2e5-6ae0fc786371" />
- color change; it doesn’t feel as interesting.
 
+Access the page here:
+https://micahparnass.github.io/midterm-website/book.html 
 
 [eagle.mp3](https://github.com/user-attachments/files/34044489/eagle.mp3)
 [book.html](https://github.com/user-attachments/files/34044501/book.html)
